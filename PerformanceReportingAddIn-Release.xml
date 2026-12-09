@@ -1,20 +1,23 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created:ce44715c-8c4e-446b-879c-ea9ebe0f09c8-->
 <!-- To learn about the Office Add-ins XML manifest, see https://go.microsoft.com/fwlink/?linkid=2252563. -->
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
   <!-- IMPORTANT! Id must be unique for your add-in, if you reuse this manifest ensure that you change this id to a new GUID. -->
   <Id>1c2cbc9e-a0de-4258-b36a-88460bf0286b</Id>
   <Version>1.0.0.0</Version>
-  <ProviderName>Amir Radaiee</ProviderName>
+  <ProviderName>دفتر مقررات ملی و کنترل ساختمان</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
   <!-- The display name of your add-in. Used on the store and various places of the Office UI such as the add-ins dialog. -->
-  <DisplayName DefaultValue="Performance Reporting" />
-  <Description DefaultValue="Excel-based Performance Reporting Add-in" />
+  <DisplayName DefaultValue="سامانه مدیریت و گزارش عملکرد" />
+  <Description DefaultValue="سامانه مدیریت و گزارش عملکرد؛ بستری برای پشتیبانی از برنامه‌ریزی راهبردی، ثبت مستمر گزارش عملکرد و ارزیابی عملکرد در دفتر مقررات ملی و کنترل ساختمان." />
   <!-- Icon for your add-in. Used on installation screens and the add-ins dialog. -->
   <IconUrl DefaultValue="https://aradaiee.github.io/PerformanceReportingAddIn-Pages/Images/Button32x32.png" />
   <SupportUrl DefaultValue="https://github.com/aradaiee/PerformanceReportingAddIn-Pages" />
   <!-- Domains that will be allowed when navigating. For example, if you use ShowTaskpane and then have an href link, navigation will only be allowed if the domain is on this list. -->
   <AppDomains>
+    <AppDomain>AppDomain1</AppDomain>
+    <AppDomain>AppDomain2</AppDomain>
+    <AppDomain>AppDomain3</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Workbook" />
@@ -30,11 +33,6 @@
     <Hosts>
       <Host xsi:type="Workbook">
         <DesktopFormFactor>
-          <GetStarted>
-            <Title resid="Contoso.GetStarted.Title" />
-            <Description resid="Contoso.GetStarted.Description" />
-            <LearnMoreUrl resid="Contoso.GetStarted.LearnMoreUrl" />
-          </GetStarted>
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
             <OfficeTab id="TabHome">
               <Group id="Contoso.Group1">
@@ -74,16 +72,13 @@
       </bt:Images>
       <bt:Urls>
         <bt:Url id="Contoso.Taskpane.Url" DefaultValue="https://aradaiee.github.io/PerformanceReportingAddIn-Pages/Home.html" />
-        <bt:Url id="Contoso.GetStarted.LearnMoreUrl" DefaultValue="https://go.microsoft.com/fwlink/?LinkId=276812" />
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="Contoso.TaskpaneButton.Label" DefaultValue="Performance Reporting" />
-        <bt:String id="Contoso.Group1Label" DefaultValue="Commands Group" />
-        <bt:String id="Contoso.GetStarted.Title" DefaultValue="Welcome to Performance Reporting" />
+        <bt:String id="Contoso.TaskpaneButton.Label" DefaultValue="گزارش عملکرد" />
+        <bt:String id="Contoso.Group1Label" DefaultValue="گزارش عملکرد" />
       </bt:ShortStrings>
       <bt:LongStrings>
-        <bt:String id="Contoso.TaskpaneButton.Tooltip" DefaultValue="Open the Performance Reporting task pane." />
-        <bt:String id="Contoso.GetStarted.Description" DefaultValue="Open the Performance Reporting task pane from the Home tab to get started." />
+        <bt:String id="Contoso.TaskpaneButton.Tooltip" DefaultValue="باز کردن پنل گزارش عملکرد" />
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>
